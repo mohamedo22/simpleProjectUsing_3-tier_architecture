@@ -1,0 +1,6 @@
+@tranProject_HostAddress = http://localhost:5166
+
+GET {{tranProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
